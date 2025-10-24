@@ -1,4 +1,4 @@
-# Product Vision
+# Objective
 
 Simplify communication between lawyers and clients while making legal processes easier to understand.
 
