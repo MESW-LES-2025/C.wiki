@@ -7,4 +7,4 @@ This page has the architecture page of the project
 
 # Database UML
 
-![Databse UML](/home/jose-costa/Documents/UniProjects/C/DB_UML.pdf)
+![Databse UML]()
