@@ -5,7 +5,6 @@ This page has the architecture page of the project
 
 # Architectural model
 
-
 # Database UML
 
-![alt](url)
+![Databse UML](/home/jose-costa/Documents/UniProjects/C/DB_UML.pdf)
