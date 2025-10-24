@@ -1,0 +1,1 @@
+This page has the architecture page of the project
