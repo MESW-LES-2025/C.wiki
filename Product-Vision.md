@@ -1,4 +1,6 @@
-# Objective
+# Product Vision
+
+## Objective
 
 Simplify communication between lawyers and clients while making legal processes easier to understand.
 
@@ -34,3 +36,14 @@ Simplify communication between lawyers and clients while making legal processes 
 - Position the brand as a trusted partner for digital transformation in the legal sector  
 - Differentiate from competitors through AI-powered assistance and user-centric design  
 
+# Architecture
+
+This section holds the information related to the architecture of the website
+
+## Domain model
+
+[Domain Model](https://github.com/MESW-LES-2025/C/blob/main/documentation/Domain_Model.svg)
+
+## Database UML (WIP)
+
+[Database UML](https://github.com/MESW-LES-2025/C/blob/main/documentation/DB_UML.svg)
