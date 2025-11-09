@@ -31,7 +31,7 @@ It bridges gaps in understanding, provides transparency, and automates repetitiv
 
 Category | Tools / Technologies | Notes
 -- | -- | --
-Design & Prototyping | Miro (brainstorming and navigation flows) <br/> Figma (UI/UX prototypes) | Visual and collaborative alignment
+Design & Prototyping | [Miro](https://miro.com/app/board/uXjVJ_TlSTU=/) (brainstorming and navigation flows) <br/> [Figma](https://www.figma.com/design/ikYWLMQOzDMMxYz5rcpeKb/LES?node-id=0-1&p=f&m=draw) (UI/UX prototypes) | Visual and collaborative alignment
 Frontend | Angular 19<br/> TypeScript<br/> Vite<br/> Nginx | Modern and high-performance web development
 Backend | ASP.NET Core 9.0.<br/> NET SDK 9.0<br/> C# | High performance and native REST API integration
 Database & Storage | PostgreSQL 16<br/> Qdrant (for AI and vector embeddings) | Support for structured and semantic data
