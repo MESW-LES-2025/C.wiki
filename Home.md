@@ -49,7 +49,6 @@ DevOps & Tools | Docker & Docker Compose<br/> Make<br/> Git | Continuous automat
 > Initial Prototypes
 Early studies of layout and screen flow:
 * Login and Authentication
-* Home
 * Clients (List, Create, View, Update, Delete)
 
 *Prototypes available in the Figma repository* ([Figma](https://www.figma.com/design/ikYWLMQOzDMMxYz5rcpeKb/LES?node-id=0-1&p=f&m=draw))
@@ -77,7 +76,7 @@ Early studies of layout and screen flow:
     <img src="https://github.com/MESW-LES-2025/C/blob/main/documentation/DB_UML%20(Core).svg" alt="drawing" width="200"/>
 </a>
 
-* Developed the Home and Clients screens (List, Create, View, Update, Delete).
+* Developed Clients screens (List, Create, View, Update, Delete).
 * Established initial frontend-backend integration.
 * Continuously adapted the backlog, applying Scrum principles to respond to changes.
 * Reviewed and consolidated Figma prototypes.
@@ -101,7 +100,7 @@ Presentation of the product increment with implemented client management feature
 
 
 *Review Deliverables:*
-* Demonstration the developed functionalities.
+* Demonstration of the developed functionalities:
 
 ADD VIDEO:
 
