@@ -25,7 +25,7 @@ It bridges gaps in understanding, provides transparency, and automates repetitiv
 * Initial definition of personas (Administrator, Lawyer, Client).
 
 ### Selected Tools and Technologies
-* Comparative study of tools prioritizing performance, scalability, and integration with modern AI components.
+* Comparative study of tools that prioritize performance, scalability, and integration with modern AI components. Results follow:
 
 Category | Tools / Technologies | Notes
 -- | -- | --
@@ -68,12 +68,7 @@ Early studies of layout and screen flow:
 
 
 ### Activities Performed
-* Created and structured the PostgreSQL database with defined entities and relationships.
-
-<a href="https://github.com/MESW-LES-2025/C/blob/main/documentation/DB_UML%20(Core).svg" target="_blank">
-    <img src="https://github.com/MESW-LES-2025/C/blob/main/documentation/DB_UML%20(Core).svg" alt="drawing" width="200"/>
-</a>
-
+* Created and structured the PostgreSQL database with defined entities and relationships. [DataBase](https://github.com/MESW-LES-2025/C/blob/main/documentation/DB_UML%20(Core).svg)
 * Developed Clients screens (List, Create, View, Update, Delete).
 * Established initial frontend-backend integration.
 * Continuously adapted the backlog, applying Scrum principles to respond to changes.
