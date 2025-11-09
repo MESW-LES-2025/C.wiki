@@ -31,11 +31,11 @@ It bridges gaps in understanding, provides transparency, and automates repetitiv
 
 Category | Tools / Technologies | Notes
 -- | -- | --
-Design & Prototyping | Miro (brainstorming and navigation flows)Figma (UI/UX prototypes) | Visual and collaborative alignment
-Frontend | Angular 19TypeScriptViteNginx | Modern and high-performance web development
-Backend | ASP.NET Core 9.0.NET SDK 9.0C# | High performance and native REST API integration
-Database & Storage | PostgreSQL 16Qdrant (for AI and vector embeddings) | Support for structured and semantic data
-DevOps & Tools | Docker & Docker ComposeMakeGit | Continuous automation and versioning
+Design & Prototyping | Miro (brainstorming and navigation flows) <br/> Figma (UI/UX prototypes) | Visual and collaborative alignment
+Frontend | Angular 19<br/> TypeScript<br/> Vite<br/> Nginx | Modern and high-performance web development
+Backend | ASP.NET Core 9.0.<br/> NET SDK 9.0<br/> C# | High performance and native REST API integration
+Database & Storage | PostgreSQL 16<br/> Qdrant (for AI and vector embeddings) | Support for structured and semantic data
+DevOps & Tools | Docker & Docker Compose<br/> Make<br/> Git | Continuous automation and versioning
 
 
 
@@ -70,7 +70,7 @@ Early studies of layout and screen flow:
 
 
 > Activities Performed
-* Created and structured the PostgreSQL database with defined entities and relationships.
+* Created and structured the PostgreSQL database with defined entities and relationships. (DB_UML). ![alt](url)  
 * Developed the Home and Clients screens (List, Create, View, Update, Delete).
 * Established initial frontend-backend integration.
 * Continuously adapted the backlog, applying Scrum principles to respond to changes.
@@ -142,7 +142,7 @@ Deliverable | Description
 -- | --
 Lawyer UI Screens  | List, View, Create, Update, Delete
 Backend API Integration  | Lawyers Controller and endpoints
-Testing  | Unit and integration tests (≥70% coverage)
+Testing  | Regression test
 Documentation  | Updated API docs and data models
 
 
