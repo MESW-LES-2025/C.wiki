@@ -88,28 +88,39 @@ Documentation  | Updated in Git repository
 
 
 ## Closing Iteration 1
-**Sprint Review**
+### Sprint Review
+
 Presentation of the product increment with implemented client management features.
 
-**Review Deliverables:
-* Demonstration of the developed functionalities: [Consilium Sprint 1 - video](https://drive.google.com/file/d/1-yMR_ZgUDDKbukrZNAOal3PM9redWI5Q/view?usp=sharing)
+### Review Deliverables:
+* Demonstration of the developed functionalities: [Consilium Sprint 1 - Demo highlight video](https://drive.google.com/file/d/1-yMR_ZgUDDKbukrZNAOal3PM9redWI5Q/view?usp=sharing)
 
 Feature | Description | Demo Highlights
 -- | -- | --
 List Clients | Paginated, searchable, and filterable list of clients. | Displayed sorting, search, and “New Client” navigation.
-Create Client | Form with validation, unique checks, and cancel confirmation. | Live demo of form submission and validation errors.
+Create Client | Form with validation, unique checks, and cancel confirmation. | Live demo of form submission.
 View Client Details | Read-only view with full client info and action buttons. | Showed navigation between details and edit modes.
 Update Client | Editable pre-filled form with data validation and status toggle. | Demonstrated field updates and confirmation messages.
 Delete Client | GDPR-compliant deletion logic with confirmation dialog. | Showed safe deletion process for eligible clients.
 
 
-**Achieved results
+### Achieved results
+
 All planned functionalities were successfully delivered and tested, ensuring consistent design, usability, and compliance across all client-related screens. The integration between frontend and backend was validated, confirming data synchronization and form validations. The Client Management Module is now fully operational and ready for extension in upcoming iterations (e.g., Lawyer and Case Management modules).
 
 
-* “Planned vs Developed” comparison with Project Board (Kanban) screenshots.
-[Board - End of Sprint 1](https://drive.google.com/file/d/1qzE5xPiF_eCk4hHCY3uJGjMhKZxizvpn/view?usp=sharing)
+### Planned vs Developed comparison with Project Board (Kanban) screenshots.
+[Project Board - End of Sprint 1](https://drive.google.com/file/d/1qzE5xPiF_eCk4hHCY3uJGjMhKZxizvpn/view?usp=sharing)
 
+[Project Board - End of Sprint 1 (screenshot)](https://drive.google.com/file/d/1nCvtSC3uvamikGQJrQmFSf2k4KaAKJ76/view?usp=sharing)
+
+Feature | Planned (Function) | Achieved (Buttons & Behavior) | Status | Checked
+-- | -- | -- | -- | --
+List Clients | Paginated, searchable, and filterable list with sort and status filter; “New Client” navigation. | Implemented list with pagination, filters, search (Name, NIF, Email), sorting, and buttons: Search, New Client, View Details. | Completed | ok
+Create Client | Form with mandatory fields (Name, NIF, Email, Phone), unique validation, default “Active” status, cancel confirmation. | Fully functional creation form with buttons: Save, Cancel, validation messages, and unique checks for NIF/Email. | Completed | ok
+View Client Details | Read-only view with complete client info and action buttons for navigation. | Implemented detail view with buttons: Edit Record, Delete Record, Back to List; all data displayed clearly. | Completed | ok
+Update Client | Editable pre-filled form with unique checks, status change (Active/Inactive), and cancel option. | Implemented edit form with buttons: Save Changes, Cancel; validations and confirmation messages included. | Completed | ok
+Delete Client | Permanent deletion (GDPR compliant), only if no active cases, confirmation before deletion. | Fully functional delete logic with button: Delete Record; includes confirmation popup and backend validation. | Completed | ok
 
 
 ## Sprint Retrospective
@@ -162,11 +173,11 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 *User Stories in Sprint Backlog*
 ID | User Story | Estimation (Story Points) | Notes
 -- | -- | -- | --
-US01 | List Lawyers | 5 | Paginated list, search, and filters (Active/Inactive)
-US02 | View Lawyer Details | 5 | Read-only detail page
-US03 | Create a Lawyer | 5 | Registration form with validation and default “Active” status
-US04 | Update a Lawyer | 5 | Update form with unique identifier validation
-US05 | Delete a Lawyer | 5 | Deletion with active-case verification
+US09 | List Lawyers | 5 | Paginated list, search, and filters (Active/Inactive)
+US10 | View Lawyer Details | 5 | Read-only detail page
+US08 | Create a Lawyer | 5 | Registration form with validation and default “Active” status
+US11 | Update a Lawyer | 5 | Update form with unique identifier validation
+US12 | Delete a Lawyer | 5 | Deletion with active-case verification
 
 
 ## Planned Deliverables
@@ -175,7 +186,7 @@ Deliverable | Description
 -- | --
 Lawyer UI Screens  | List, View, Create, Update, Delete
 Backend API Integration  | Lawyers Controller and endpoints
-Testing  | Regression test
+Testing  | Regression test (100%)
 Documentation  | Updated API docs and data models
 
 
