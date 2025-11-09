@@ -100,32 +100,66 @@ Presentation of the product increment with implemented client management feature
 
 
 *Review Deliverables:*
-* Demonstration of the developed functionalities:
-
-ADD VIDEO:
+* Demonstration of the developed functionalities: [Consilium Sprint 1](https://drive.google.com/file/d/1-yMR_ZgUDDKbukrZNAOal3PM9redWI5Q/view?usp=sharing)
 
 * Text summary of the achieved results.
+All planned functionalities were successfully delivered and tested, ensuring consistent design, usability, and compliance across all client-related screens. The integration between frontend and backend was validated, confirming data synchronization and form validations.
 
 
-* “Planned vs Developed” comparison with Project Board (Kanban) screenshots. (burndown chart?)
+
+
+The Client Management Module is now fully operational and ready for extension in upcoming iterations (e.g., Lawyer and Case Management modules).
+
+
+
+
+
+
+
+* “Planned vs Developed” comparison with Project Board (Kanban) screenshots.
+[Board - End of Sprint 1](https://drive.google.com/file/d/1qzE5xPiF_eCk4hHCY3uJGjMhKZxizvpn/view?usp=sharing)
+
 
 
 ## Sprint Retrospective
-*Did Well*
+**Did Well**
+* Incredible push with so little time!
+* Website has almost no bugs and is well directed (good job guys)
+* We made solid progress on the infrastructure aspects of the app, as well as on the core features planned for this sprint (Clients CRUD), thanks to an incredible late push in the last 4 days.
+* UI components were well structured and matched the respective wireframes.
+* The workflow with GitHub (branches, commits, and PRs) was organized and effective.
+* The code was written intentionally, with attention to best practices and reusability for future development.
+* Urgency sense;
+* Tech knowledge;
+* Fast impediment resolution.
 
-* Effective collaboration between frontend and backend teams.
-* Clear communication and fast impediment resolution.
+**Do Differently**
+* Lack of planning
+* Business Logic has to he refined
+* Only 3 people with commits…
+* Improve priority definition to ensure a clearer and calmer development process.
+* Allocate more time for testing during development.
+* Document technical decisions more clearly to support future maintenance and improve component reusability (especially on the frontend).
+* Increase communication during development to prevent integration and implementation issues.
+* Better balance the workload across the team so that no member becomes overly overwhelmed.
+* Follow the sprint plan;
+* More engagement;
+* Prioritize the homework;
+* Avoid long argues to small issues;
+* QA for all deliverables, including (and mainly) the product released at the end of the sprint;
 
-*Do Differently*
-
-* 
-
-*Puzzles*
+**Puzzles**
+* Lack of automated AC tests
+* How we will handle the decision-making process, especially when some team members can’t be present in class when key decisions are made.
+* Managing five different personalities and egos — each with their own opinions. We all believe our perspective is valid (at least initially), and constructive discussion is meant to expose these different points of view and help us reach alignment. However, that’s not always possible, so each of us needs to be willing to compromise when necessary.
+* Refine the US during the sprint planning;
+* Model the whole BD before the real usage;
+* Wait Back-end finishes (or be advanced) to start front-end;
+* Define main infrastructure subjects during the sprint;
 
 
 ## Iteration 2 – Lawyer Management Module (Sprint 2)
 *Iteration Objectives*
-
 * Implement the Lawyer Management module.
 * Reuse and extend the architecture model applied in the Clients module.
 * Improve testing coverage and technical documentation.
