@@ -1,4 +1,4 @@
-# Consilium Wiki Home Page 
+### Consilium Wiki Home Page 
 
 Welcome to the **Consilium** project documentation.  
 Here you'll find resources, guides, and architectural overviews for developers, designers, and stakeholders.
@@ -11,14 +11,14 @@ Consilium is an **AI-powered communication and case management platform** design
 It bridges gaps in understanding, provides transparency, and automates repetitive workflows in the legal process.
 
 ## Iteration 0 - Project Inception
-> Iteration Objectives
+### Iteration Objectives
 
-* Align the product vision and initial scope;
+* Align the product vision and initial scope; ![Product Vision](https://drive.google.com/file/d/1BiyKkj-8DyMMZrLYne5Hqxan-ISik0ex/view?usp=sharing)
 * Define tools, technologies, and development practices;
 * Structure the initial backlog and define DoR (Definition of Ready) and DoD (Definition of Done);
 * Start studying the layout and system architecture;
 
-> Activities Performed
+### Activities Performed
 
 **Requirements Brainstorming**
 * Collaborative sessions with the team to gather main User Stories and Functional/Non-Functional Requirements;
@@ -27,7 +27,7 @@ It bridges gaps in understanding, provides transparency, and automates repetitiv
 **Tech Surveys**
 * Comparative study of tools prioritizing performance, scalability, and integration with modern AI components.
 
-> Selected Tools and Technologies
+### Selected Tools and Technologies
 
 Category | Tools / Technologies | Notes
 -- | -- | --
@@ -40,13 +40,13 @@ DevOps & Tools | Docker & Docker Compose<br/> Make<br/> Git | Continuous automat
 
 
 
-> Key Definitions
+### Key Definitions
 * US (User Stories), AC (Acceptance Criteria) – defined for the first screens.
 * DoR (Definition of Ready) – validated for both business and technical aspects.
 * DoD (Definition of Done) – includes quality criteria, code review, unit testing, and continuous integration.
 
 
-> Initial Prototypes
+### Initial Prototypes
 Early studies of layout and screen flow:
 * Login and Authentication
 * Clients (List, Create, View, Update, Delete)
@@ -55,13 +55,13 @@ Early studies of layout and screen flow:
 
 
 ## Iteration 1 – Client Management Module (Sprint 1)
-> Iteration Objectives
-* Implement the Client Management module.
+### Iteration Objectives
+* Implement the **Client Management** module.
 * Develop the database and main UI screens (Clients).
 * Validate the Scrum process under changing requirements.
 
 
-> User Stories Developed
+### User Stories Developed
 * List Clients
 * Create New Client
 * View Client Details
@@ -69,7 +69,7 @@ Early studies of layout and screen flow:
 * Delete Client
 
 
-> Activities Performed
+### Activities Performed
 * Created and structured the PostgreSQL database with defined entities and relationships.
 
 <a href="https://github.com/MESW-LES-2025/C/blob/main/documentation/DB_UML%20(Core).svg" target="_blank">
