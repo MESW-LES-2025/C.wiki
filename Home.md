@@ -13,7 +13,7 @@ It bridges gaps in understanding, provides transparency, and automates repetitiv
 ## Iteration 0 - Project Inception
 ### Iteration Objectives
 
-* Align the product vision and initial scope; ![Product Vision](https://drive.google.com/file/d/1BiyKkj-8DyMMZrLYne5Hqxan-ISik0ex/view?usp=sharing)
+* Align the [product vision](https://drive.google.com/file/d/1BiyKkj-8DyMMZrLYne5Hqxan-ISik0ex/view?usp=sharing) and initial scope; 
 * Define tools, technologies, and development practices;
 * Structure the initial backlog and define DoR (Definition of Ready) and DoD (Definition of Done);
 * Start studying the layout and system architecture;
@@ -24,10 +24,8 @@ It bridges gaps in understanding, provides transparency, and automates repetitiv
 * Collaborative sessions with the team to gather main User Stories and Functional/Non-Functional Requirements;
 * Initial definition of personas (Administrator, Lawyer, Client).
 
-**Tech Surveys**
-* Comparative study of tools prioritizing performance, scalability, and integration with modern AI components.
-
 ### Selected Tools and Technologies
+* Comparative study of tools prioritizing performance, scalability, and integration with modern AI components.
 
 Category | Tools / Technologies | Notes
 -- | -- | --
@@ -98,22 +96,20 @@ Documentation  | Updated in Git repository
 **Sprint Review**
 Presentation of the product increment with implemented client management features.
 
+**Review Deliverables:
+* Demonstration of the developed functionalities: [Consilium Sprint 1 - video](https://drive.google.com/file/d/1-yMR_ZgUDDKbukrZNAOal3PM9redWI5Q/view?usp=sharing)
 
-*Review Deliverables:*
-* Demonstration of the developed functionalities: [Consilium Sprint 1](https://drive.google.com/file/d/1-yMR_ZgUDDKbukrZNAOal3PM9redWI5Q/view?usp=sharing)
-
-* Text summary of the achieved results.
-All planned functionalities were successfully delivered and tested, ensuring consistent design, usability, and compliance across all client-related screens. The integration between frontend and backend was validated, confirming data synchronization and form validations.
-
-
-
-
-The Client Management Module is now fully operational and ready for extension in upcoming iterations (e.g., Lawyer and Case Management modules).
-
+Feature | Description | Demo Highlights
+-- | -- | --
+List Clients | Paginated, searchable, and filterable list of clients. | Displayed sorting, search, and “New Client” navigation.
+Create Client | Form with validation, unique checks, and cancel confirmation. | Live demo of form submission and validation errors.
+View Client Details | Read-only view with full client info and action buttons. | Showed navigation between details and edit modes.
+Update Client | Editable pre-filled form with data validation and status toggle. | Demonstrated field updates and confirmation messages.
+Delete Client | GDPR-compliant deletion logic with confirmation dialog. | Showed safe deletion process for eligible clients.
 
 
-
-
+**Achieved results
+All planned functionalities were successfully delivered and tested, ensuring consistent design, usability, and compliance across all client-related screens. The integration between frontend and backend was validated, confirming data synchronization and form validations. The Client Management Module is now fully operational and ready for extension in upcoming iterations (e.g., Lawyer and Case Management modules).
 
 
 * “Planned vs Developed” comparison with Project Board (Kanban) screenshots.
@@ -122,6 +118,8 @@ The Client Management Module is now fully operational and ready for extension in
 
 
 ## Sprint Retrospective
+This ceremony captures key learnings, improvement opportunities, and proposed actions to strengthen team alignment and ensure steady progress toward the project’s objectives.
+
 **Did Well**
 * Incredible push with so little time!
 * Website has almost no bugs and is well directed (good job guys)
