@@ -1,4 +1,4 @@
-### Consilium Wiki Home Page 
+# Consilium Wiki Home Page 
 
 Welcome to the **Consilium** project documentation.  
 Here you'll find resources, guides, and architectural overviews for developers, designers, and stakeholders.
