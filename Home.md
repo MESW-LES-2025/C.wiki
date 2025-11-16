@@ -7,6 +7,13 @@ Production Link: https://consilium-web-prod-ea6s.onrender.com/
 
 Staging Link: https://consilium-web-staging.onrender.com/
 
+In order to login you can use these credentials to have access to an admin account:
+
+ - email: professor@gmail.com
+ - password: password
+
+If the login is not working, please add "home" in front of the link that you are using.
+
 ---
 
 ## Overview
