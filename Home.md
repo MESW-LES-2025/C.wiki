@@ -12,8 +12,6 @@ In order to login you can use these credentials to have access to an admin accou
  - email: professor@gmail.com
  - password: password
 
-If the login is not working, please add "home" in front of the link that you are using.
-
 ---
 
 ## Overview
