@@ -199,3 +199,78 @@ Testing  | Regression test (100%)
 Documentation  | Updated API docs and data models
 
 
+## Closing Iteration (Sprint 2) =================++++++++++++++=============+++++++++++++++++++==============+++++++++++++++++
+### Sprint Review
+
+Presentation of the product increment with implemented lawyer management features and backend process preparation.
+
+
+### Review Deliverables:
+* Demonstration of the developed functionalities: [Consilium Sprint 2 - Demo highlight video](https://drive) (ADICIONAR)
+
+
+Feature | Description | Demo Highlights
+-- | -- | --
+List Clients | Paginated, searchable, and filterable list of clients. | Displayed sorting, search, and “New Client” navigation.
+Create Client | Form with validation, unique checks, and cancel confirmation. | Live demo of form submission.
+View Client Details | Read-only view with full client info and action buttons. | Showed navigation between details and edit modes.
+Update Client | Editable pre-filled form with data validation and status toggle. | Demonstrated field updates and confirmation messages.
+Delete Client | GDPR-compliant deletion logic with confirmation dialog. | Showed safe deletion process for eligible clients.
+
+
+### Achieved results
+
+All planned functionalities were successfully delivered and tested, ensuring consistent design, usability, and compliance across all client-related screens. The integration between frontend and backend was validated, confirming data synchronization and form validations. The Client Management Module is now fully operational and ready for extension in upcoming iterations (e.g., Lawyer and Case Management modules).
+
+
+### Planned vs Developed comparison with Project Board (Kanban) screenshots.
+[Project Board - End of Sprint 2](https://drive.google.com)
+
+[Project Board - End of Sprint 2 (screenshot)](https://drive.google.com/)
+
+Feature | Planned (Function) | Achieved (Buttons & Behavior) | Status | Checked
+-- | -- | -- | -- | --
+List Clients | Paginated, searchable, and filterable list with sort and status filter; “New Client” navigation. | Implemented list with pagination, filters, search (Name, NIF, Email), sorting, and buttons: Search, New Client, View Details. | Completed | ok
+Create Client | Form with mandatory fields (Name, NIF, Email, Phone), unique validation, default “Active” status, cancel confirmation. | Fully functional creation form with buttons: Save, Cancel, validation messages, and unique checks for NIF/Email. | Completed | ok
+View Client Details | Read-only view with complete client info and action buttons for navigation. | Implemented detail view with buttons: Edit Record, Delete Record, Back to List; all data displayed clearly. | Completed | ok
+Update Client | Editable pre-filled form with unique checks, status change (Active/Inactive), and cancel option. | Implemented edit form with buttons: Save Changes, Cancel; validations and confirmation messages included. | Completed | ok
+Delete Client | Permanent deletion (GDPR compliant), only if no active cases, confirmation before deletion. | Fully functional delete logic with button: Delete Record; includes confirmation popup and backend validation. | Completed | ok
+
+
+## Sprint Retrospective
+This ceremony captures key learnings, improvement opportunities, and proposed actions to strengthen team alignment and ensure steady progress toward the project’s objectives.
+
+**Did Well**
+* Incredible push with so little time!
+* Website has almost no bugs and is well directed (good job guys)
+* We made solid progress on the infrastructure aspects of the app, as well as on the core features planned for this sprint (Clients CRUD), thanks to an incredible late push in the last 4 days.
+* UI components were well structured and matched the respective wireframes.
+* The workflow with GitHub (branches, commits, and PRs) was organized and effective.
+* The code was written intentionally, with attention to best practices and reusability for future development.
+* Urgency sense;
+* Tech knowledge;
+* Fast impediment resolution.
+
+**Do Differently**
+* Lack of planning
+* Business Logic has to he refined
+* Only 3 people with commits…
+* Improve priority definition to ensure a clearer and calmer development process.
+* Allocate more time for testing during development.
+* Document technical decisions more clearly to support future maintenance and improve component reusability (especially on the frontend).
+* Increase communication during development to prevent integration and implementation issues.
+* Better balance the workload across the team so that no member becomes overly overwhelmed.
+* Follow the sprint plan;
+* More engagement;
+* Prioritize the homework;
+* Avoid long argues to small issues;
+* QA for all deliverables, including (and mainly) the product released at the end of the sprint;
+
+**Puzzles**
+* Lack of automated AC tests
+* How we will handle the decision-making process, especially when some team members can’t be present in class when key decisions are made.
+* Managing five different personalities and egos — each with their own opinions. We all believe our perspective is valid (at least initially), and constructive discussion is meant to expose these different points of view and help us reach alignment. However, that’s not always possible, so each of us needs to be willing to compromise when necessary.
+* Refine the US during the sprint planning;
+* Model the whole BD before the real usage;
+* Wait Back-end finishes (or be advanced) to start front-end;
+* Define main infrastructure subjects during the sprint;
