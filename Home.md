@@ -222,11 +222,18 @@ Delete Process | Status change to 'Archived' or 'Suspended' (inactivation) via a
 
 ### Achieved results
 
-Sprint 2 focused on fixing critical bugs, and advancing data modeling for the next major feature: Processes. The main challenge was scope management, resulting in the decision to simplify the Processes design architecture and postpone the implementation of complex functionalities (such as class actions). The backend progressed significantly with the Lawyers CRUD and the adjustment of the data model to reflect the new requirements for Person (User ->Person) and contact data (PHONE/ADDRESS). At the end of the sprint, the group faced a GitHub Actions minute quota issue, resolved by the decision to make the repository public to ensure the continuity of continuous integration and continuous deployment (CI/CD).
+Sprint 2 focused on fixing critical bugs, and advancing data modeling for the next major feature: Processes. The main challenge was scope management, resulting in the decision to simplify the Processes design architecture and postpone the implementation of complex functionalities (such as class actions). 
+
+The Lawyer Management Module is now operational and ready for extension in upcoming iterations (e.g., Process Management modules). The backend progressed significantly with the Process CRUD and the adjustment of the data model to reflect the new requirements for Person (User ->Person) and contact data (PHONE/ADDRESS). 
+
+At the end of the sprint, the group faced a GitHub Actions minute quota issue, resolved by the decision to make the repository public to ensure the continuity of continuous integration and continuous deployment (CI/CD).
 
 
-### Planned vs Developed comparison with Project Board (Kanban) screenshots.
-[Project Board - End of Sprint 2](https://drive.google.com/file/d/1g_W1gCv1AQWYFB_66fVizOJMRojQhVVP/view?usp=sharing)
+### Planned vs Developed comparison with Project Board (Kanban) screenshots
+
+[Project Board - Start of Sprint 2](https://drive.google.com/file/d/1__lmf_GNUoX7OgVNns7hmNUnYgh254Dw/view?usp=sharing)
+
+[Project Board - End of Sprint 2](https://drive.google.com/file/d/1jGWN8yyb7ruUMBiHUwdzHmbKgproY1fj/view?usp=sharing)
 
 Feature | Planned (Function) | Achieved (Buttons & Behavior) | Status | Checked
 -- | -- | -- | -- | --
