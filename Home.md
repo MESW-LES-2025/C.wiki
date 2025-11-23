@@ -230,12 +230,12 @@ All planned functionalities were successfully delivered and tested, ensuring con
 
 Feature | Planned (Function) | Achieved (Buttons & Behavior) | Status | Checked
 -- | -- | -- | -- | --
-List Clients | Paginated, searchable, and filterable list with sort and status filter; “New Client” navigation. | Implemented list with pagination, filters, search (Name, NIF, Email), sorting, and buttons: Search, New Client, View Details. | Completed | ok
-Create Client | Form with mandatory fields (Name, NIF, Email, Phone), unique validation, default “Active” status, cancel confirmation. | Fully functional creation form with buttons: Save, Cancel, validation messages, and unique checks for NIF/Email. | Completed | ok
-View Client Details | Read-only view with complete client info and action buttons for navigation. | Implemented detail view with buttons: Edit Record, Delete Record, Back to List; all data displayed clearly. | Completed | ok
-Update Client | Editable pre-filled form with unique checks, status change (Active/Inactive), and cancel option. | Implemented edit form with buttons: Save Changes, Cancel; validations and confirmation messages included. | Completed | ok
-Delete Client | Permanent deletion (GDPR compliant), only if no active cases, confirmation before deletion. | Fully functional delete logic with button: Delete Record; includes confirmation popup and backend validation. | Completed | ok
-
+t |t  | t |t | 
+ |  |  | | 
+ |  |  | | 
+ |  |  | | 
+ |  |  | | 
+ |  |  | | 
 
 ## Sprint Retrospective
 This ceremony captures key learnings, improvement opportunities, and proposed actions to strengthen team alignment and ensure steady progress toward the project’s objectives.
