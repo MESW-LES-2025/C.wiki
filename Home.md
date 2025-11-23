@@ -199,14 +199,14 @@ Testing  | Regression test (100%)
 Documentation  | Updated API docs and data models
 
 
-## Closing Iteration (Sprint 2) =================++++++++++++++=============+++++++++++++++++++==============+++++++++++++++++
+## Closing Iteration (Sprint 2) 
 ### Sprint Review
 
 Presentation of the product increment with implemented lawyer management features and backend process preparation.
 
 
 ### Review Deliverables:
-* Demonstration of the developed functionalities: [Consilium Sprint 2 - Demo highlight video](https://drive) (ADICIONAR)
+* Demonstration of the developed functionalities: [Consilium Sprint 2 - Demo highlight video](https://drive.google.com/file/d/1g_W1gCv1AQWYFB_66fVizOJMRojQhVVP/view?usp=sharing)
 
 
 Feature | Description | Demo Highlights
@@ -220,13 +220,12 @@ Delete Client | GDPR-compliant deletion logic with confirmation dialog. | Showed
 
 ### Achieved results
 
-All planned functionalities were successfully delivered and tested, ensuring consistent design, usability, and compliance across all lawyer-related screens and backend process preparation. The integration between frontend and backend was validated (Lawyers), confirming data synchronization and form validations. The Lawyer Management Module is now fully operational and ready for extension in upcoming iterations (e.g., Process Management frontend).
+Sprint 2 focused on fixing critical bugs, and advancing data modeling for the next major feature: Processes. The main challenge was scope management, resulting in the decision to simplify the Processes design architecture and postpone the implementation of complex functionalities (such as class actions). The backend progressed significantly with the Lawyers CRUD and the adjustment of the data model to reflect the new requirements for Person (User ->Person) and contact data (PHONE/ADDRESS). At the end of the sprint, the group faced a GitHub Actions minute quota issue, resolved by the decision to make the repository public to ensure the continuity of continuous integration and continuous deployment (CI/CD).
 
 
 ### Planned vs Developed comparison with Project Board (Kanban) screenshots.
 [Project Board - End of Sprint 2](https://drive.google.com)
 
-[Project Board - End of Sprint 2 (screenshot)](https://drive.google.com/)
 
 Feature | Planned (Function) | Achieved (Buttons & Behavior) | Status | Checked
 -- | -- | -- | -- | --
