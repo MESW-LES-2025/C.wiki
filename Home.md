@@ -231,7 +231,7 @@ All planned functionalities were successfully delivered and tested, ensuring con
 Feature | Planned (Function) | Achieved (Buttons & Behavior) | Status | Checked
 -- | -- | -- | -- | --
 [US] Lawyer - Create a Lawyer | Creation of new lawyer records with mandatory field and uniqueness validation (NIF, Prof. Register, Email).  | Backend endpoints for Lawyer CRUD with adjustments for phone numbers. Simplified frontend design (same as Client). | Completed | ok
-[US] Lawyer - List Lawyers | Paginating, searchable, and filterable list view of lawyers (by Name, NIF, Prof. Register, Status). |  | Completed | ok
+[US] Lawyer - List Lawyers | Paginating, searchable, and filterable list view of lawyers (by Name, NIF, Prof. Register, Status). | Implemented list with pagination, filters, search, sorting, and buttons: Search, Add New Lawyer, View Details. | Completed | ok
 [US] Lawyer - View Lawyer Details | Display of all professional details (including phone number) in read-only mode. |  | Completed | ok
 [US] Lawyer - Update Lawyer | Modification of data, including Status change (Active/Inactive), with CRITICAL validation to block inactivation if the lawyer has active associated cases. |  | Completed | ok
 [US] Lawyer - Delete a Lawyer | Inactivation action (soft delete) with CRITICAL validation for active cases. |  | Completed | ok
