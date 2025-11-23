@@ -224,7 +224,7 @@ Sprint 2 focused on fixing critical bugs, and advancing data modeling for the ne
 
 
 ### Planned vs Developed comparison with Project Board (Kanban) screenshots.
-[Project Board - End of Sprint 2](https://drive.google.com)
+[Project Board - End of Sprint 2](https://drive.google.com/file/d/1g_W1gCv1AQWYFB_66fVizOJMRojQhVVP/view?usp=sharing)
 
 
 Feature | Planned (Function) | Achieved (Buttons & Behavior) | Status | Checked
