@@ -220,7 +220,7 @@ Delete Client | GDPR-compliant deletion logic with confirmation dialog. | Showed
 
 ### Achieved results
 
-All planned functionalities were successfully delivered and tested, ensuring consistent design, usability, and compliance across all client-related screens. The integration between frontend and backend was validated, confirming data synchronization and form validations. The Client Management Module is now fully operational and ready for extension in upcoming iterations (e.g., Lawyer and Case Management modules).
+All planned functionalities were successfully delivered and tested, ensuring consistent design, usability, and compliance across all lawyer-related screens and backend process preparation. The integration between frontend and backend was validated (Lawyers), confirming data synchronization and form validations. The Lawyer Management Module is now fully operational and ready for extension in upcoming iterations (e.g., Process Management frontend).
 
 
 ### Planned vs Developed comparison with Project Board (Kanban) screenshots.
@@ -240,37 +240,32 @@ Delete Client | Permanent deletion (GDPR compliant), only if no active cases, co
 ## Sprint Retrospective
 This ceremony captures key learnings, improvement opportunities, and proposed actions to strengthen team alignment and ensure steady progress toward the project’s objectives.
 
-**Did Well**
-* Incredible push with so little time!
-* Website has almost no bugs and is well directed (good job guys)
-* We made solid progress on the infrastructure aspects of the app, as well as on the core features planned for this sprint (Clients CRUD), thanks to an incredible late push in the last 4 days.
-* UI components were well structured and matched the respective wireframes.
-* The workflow with GitHub (branches, commits, and PRs) was organized and effective.
-* The code was written intentionally, with attention to best practices and reusability for future development.
-* Urgency sense;
-* Tech knowledge;
-* Fast impediment resolution.
+**Did well**
+* All planned tasks were delivered and released
+* Engagement of all team members
+* Improvement of the usage of the sprint planning
+* Usage of actions
+* Usage of Milestones
+* Test Cases To be used after all Acceptance Criteria, DoR e DoD are finished
+* Tasks on Github board were better organized
+* More frequent time estimates 
 
-**Do Differently**
-* Lack of planning
-* Business Logic has to he refined
-* Only 3 people with commits…
-* Improve priority definition to ensure a clearer and calmer development process.
-* Allocate more time for testing during development.
-* Document technical decisions more clearly to support future maintenance and improve component reusability (especially on the frontend).
-* Increase communication during development to prevent integration and implementation issues.
-* Better balance the workload across the team so that no member becomes overly overwhelmed.
-* Follow the sprint plan;
-* More engagement;
-* Prioritize the homework;
-* Avoid long argues to small issues;
-* QA for all deliverables, including (and mainly) the product released at the end of the sprint;
+**Do differently**
+* Improve communication related to critical actions and matters
+* Branch cleanup after closed PRs and merges
+* Priority definition (ex: unit tests > functional test, according to evaluation criteria)
+* Doing "unnecessary things" while evaluation criteria is still not met
+* Creation of meaningless unit tests
+* Define % of coverage without align with all team members
+* Don't follow the DB model neither the script built
+* Reduce the asynchronous messages
 
 **Puzzles**
-* Lack of automated AC tests
-* How we will handle the decision-making process, especially when some team members can’t be present in class when key decisions are made.
-* Managing five different personalities and egos — each with their own opinions. We all believe our perspective is valid (at least initially), and constructive discussion is meant to expose these different points of view and help us reach alignment. However, that’s not always possible, so each of us needs to be willing to compromise when necessary.
-* Refine the US during the sprint planning;
-* Model the whole BD before the real usage;
-* Wait Back-end finishes (or be advanced) to start front-end;
-* Define main infrastructure subjects during the sprint;
+* Workload balance
+* Blurred role boundaries, with member continuously frequently working outside their core area (e.g.,frontend focusedd members ending up doing backend tasks, unit tests and other things)
+* Documentation of changes, actions taken, decisions, code structure, etc...
+* Assign tasks that another person is working on
+* Don't use the correct labels
+* Only one DB, and this leads to serious problems, as Production/Staging can and should not be affected by developments in local environment
+* Few time to planning session
+
