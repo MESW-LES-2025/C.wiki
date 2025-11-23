@@ -231,10 +231,10 @@ All planned functionalities were successfully delivered and tested, ensuring con
 Feature | Planned (Function) | Achieved (Buttons & Behavior) | Status | Checked
 -- | -- | -- | -- | --
 [US] Lawyer - Create a Lawyer | Creation of new lawyer records with mandatory field and uniqueness validation (NIF, Prof. Register, Email).  | Backend endpoints for Lawyer CRUD with adjustments for phone numbers. Simplified frontend design (same as Client). | Completed | ok
-[US] Lawyer - List Lawyers | Paginating, searchable, and filterable list view of lawyers (by Name, NIF, Prof. Register, Status). |  | | 
-[US] Lawyer - View Lawyer Details | Display of all professional details (including phone number) in read-only mode. |  | | 
-[US] Lawyer - Update Lawyer | Modification of data, including Status change (Active/Inactive), with CRITICAL validation to block inactivation if the lawyer has active associated cases. |  | | 
-[US] Lawyer - Delete a Lawyer | Inactivation action (soft delete) with CRITICAL validation for active cases. |  | | 
+[US] Lawyer - List Lawyers | Paginating, searchable, and filterable list view of lawyers (by Name, NIF, Prof. Register, Status). |  | Completed | ok
+[US] Lawyer - View Lawyer Details | Display of all professional details (including phone number) in read-only mode. |  | Completed | ok
+[US] Lawyer - Update Lawyer | Modification of data, including Status change (Active/Inactive), with CRITICAL validation to block inactivation if the lawyer has active associated cases. |  | Completed | ok
+[US] Lawyer - Delete a Lawyer | Inactivation action (soft delete) with CRITICAL validation for active cases. |  | Completed | ok
 [US] Process - Create a Process | Creation of new processes with uniqueness validation (Process Number) and active entity checks (Client, Lawyer). | Data Modeling Only (Backend): Definition of Core Requirements (title, processNumber, processType, court, clientId, etc.) | Completed (Backend Only) | ok
 [US] Process - Delete Process | Change status to 'Archived' or 'Suspended' (inactivation) without integrity block. | Data Modeling Only (Backend): Archived/Suspended Status defined as one of the Required Process States. | Completed (Backend Only) | ok
 
