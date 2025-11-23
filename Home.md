@@ -210,13 +210,13 @@ Presentation of the product increment with implemented lawyer management feature
 
 Feature | Description | Demo Highlights
 -- | -- | --
-[US] Lawyer - List Lawyers | Paginating, searchable (Name, Prof. Reg., NIF) and filterable (Status) list, with sorting and link to details. | Emphasis on Search and Filtering: Implementation of free-text search (Name, Prof. Reg., NIF) and Status filter (Active, Inactive) using an explicit "Search" button.
-[US] Lawyer - Create a Lawyer | Creation form with mandatory fields, uniqueness validation (NIF, Prof. Reg., Email), default "Active" status, and cancel confirmation. | Emphasis on Uniqueness Validation: Demonstration of rejection upon submission if NIF, Prof. Reg., or Email are already registered. Testing of all mandatory fields.
-[US] Lawyer - View Lawyer Details | Read-only view of all professional and contact details (including Phone) and navigation/action buttons. | Emphasis on Immutability and Detail: Read-Only view of the record. Clear display of Status.
-[US] Lawyer - Update Lawyer | Editable pre-filled form with uniqueness validations, Status change (Active/Inactive), and critical validation for active case integrity. | Emphasis on critical Validation: Demonstration of rejection upon submission if NIF, Prof. Reg., or Email are already registered. Testing of all mandatory fields.
-[US] Lawyer - Delete a Lawyer | Inactivation (soft delete) via "Delete" button on the list/details, preceded by confirmation and critical validation for active cases. | Emphasis on Inactivation Validation: Demonstration of the "Delete" action (inactivation) on the Detail View, showing the confirmation modal.
-[US] Process - Create a Process | Record creation with all mandatory fields (Title, Process N°, Client, Responsible Lawyer, etc.), uniqueness validation of Process N°, and active lifecycle initialization. | Data Modeling Only (Backend): Testing submission, expecting validation that all Mandatory Attributes and that the Process Number is unique.
-[US] Process - Delete Process | Status change to 'Archived' or 'Suspended' (inactivation) via action buttons on the Detail View, with confirmation and no block due to case integrity. | Data Modeling Only (Backend): Demonstration of the "Archive Case" and "Suspend Case" buttons.
+Lawyer - List Lawyers | Paginating, searchable (Name, Prof. Reg., NIF) and filterable (Status) list, with sorting and link to details. | Emphasis on Search and Filtering: Implementation of free-text search (Name, Prof. Reg., NIF) and Status filter (Active, Inactive) using an explicit "Search" button.
+Lawyer - Create a Lawyer | Creation form with mandatory fields, uniqueness validation (NIF, Prof. Reg., Email), default "Active" status, and cancel confirmation. | Emphasis on Uniqueness Validation: Demonstration of rejection upon submission if NIF, Prof. Reg., or Email are already registered. Testing of all mandatory fields.
+Lawyer - View Lawyer Details | Read-only view of all professional and contact details (including Phone) and navigation/action buttons. | Emphasis on Immutability and Detail: Read-Only view of the record. Clear display of Status.
+Lawyer - Update Lawyer | Editable pre-filled form with uniqueness validations, Status change (Active/Inactive), and critical validation for active case integrity. | Emphasis on critical Validation: Demonstration of rejection upon submission if NIF, Prof. Reg., or Email are already registered. Testing of all mandatory fields.
+Lawyer - Delete a Lawyer | Inactivation (soft delete) via "Delete" button on the list/details, preceded by confirmation and critical validation for active cases. | Emphasis on Inactivation Validation: Demonstration of the "Delete" action (inactivation) on the Detail View, showing the confirmation modal.
+Process - Create a Process | Record creation with all mandatory fields (Title, Process N°, Client, Responsible Lawyer, etc.), uniqueness validation of Process N°, and active lifecycle initialization. | Data Modeling Only (Backend): Testing submission, expecting validation that all Mandatory Attributes and that the Process Number is unique.
+Process - Delete Process | Status change to 'Archived' or 'Suspended' (inactivation) via action buttons on the Detail View, with confirmation and no block due to case integrity. | Data Modeling Only (Backend): Demonstration of the "Archive Case" and "Suspend Case" buttons.
 
 
 
@@ -228,16 +228,15 @@ Sprint 2 focused on fixing critical bugs, and advancing data modeling for the ne
 ### Planned vs Developed comparison with Project Board (Kanban) screenshots.
 [Project Board - End of Sprint 2](https://drive.google.com/file/d/1g_W1gCv1AQWYFB_66fVizOJMRojQhVVP/view?usp=sharing)
 
-
 Feature | Planned (Function) | Achieved (Buttons & Behavior) | Status | Checked
 -- | -- | -- | -- | --
-[US] Lawyer - Create a Lawyer | Creation of new lawyer records with mandatory field and uniqueness validation (NIF, Prof. Register, Email).  | Backend endpoints for Lawyer CRUD with adjustments for phone numbers. Simplified frontend design (same as Client). | Completed | ok
-[US] Lawyer - List Lawyers | Paginating, searchable, and filterable list view of lawyers (by Name, NIF, Prof. Register, Status). | Implemented list with pagination, filters, search, sorting, and buttons: Search, Add New Lawyer, View Details. | Completed | ok
-[US] Lawyer - View Lawyer Details | Display of all professional details (including phone number) in read-only mode. |  | Completed | ok
-[US] Lawyer - Update Lawyer | Modification of data, including Status change (Active/Inactive), with CRITICAL validation to block inactivation if the lawyer has active associated cases. |  | Completed | ok
-[US] Lawyer - Delete a Lawyer | Inactivation action (soft delete) with CRITICAL validation for active cases. |  | Completed | ok
-[US] Process - Create a Process | Creation of new processes with uniqueness validation (Process Number) and active entity checks (Client, Lawyer). | Data Modeling Only (Backend): Definition of Core Requirements (title, processNumber, processType, court, clientId, etc.) | Completed (Backend Only) | ok
-[US] Process - Delete Process | Change status to 'Archived' or 'Suspended' (inactivation) without integrity block. | Data Modeling Only (Backend): Archived/Suspended Status defined as one of the Required Process States. | Completed (Backend Only) | ok
+List Lawyers | Paginated, searchable and filterable list (Name, Prof. Reg. Number, NIF, Email, Status); Search button; Sort by Name and Prof. Reg. Number; Status Filter; “View Details” link. | Implemented table with pagination; search bar with Search button; filters (Status); sorting; action button “View Details”. | Completed | ok
+View Lawyer Details | Read-only view with full info (Name, NIF, Reg. Number, Contacts, Status); Action buttons for Edit & Back to List. | Detail page implemented with read-only fields; buttons: Edit Record, Back to List; clear display of status. | Completed | ok
+Update Lawyer | Editable pre-filled form; mandatory field validation; uniqueness checks (Reg. Number, NIF, Email); status toggle; blocking logic if lawyer has active cases; cancel option. | Full form behavior implemented: Save, Cancel; validations; uniqueness checks; popup for active cases when attempting inactivation; navigates back on success. | Completed | ok
+Delete / Inactivate Lawyer | Delete button in list and details; confirmation modal; block deletion if active cases exist; navigate to list after success. | Button “Delete” implemented in both screens; confirmation popup. | Completed | ok
+Create Lawyer | Form with mandatory fields; uniqueness validation; default status = Active; cancel confirmation; redirect after create. | Fully functional form; validations; uniqueness checks; default Active; buttons: Save, Cancel (with confirmation). | Completed | ok
+Create Process | Full process creation flow with mandatory fields; uniqueness of Process Number; active entity validation; lifecycle initialization; confirmation; cancel modal. | Only backend implemented: validations, uniqueness rules, lifecycle initialization. UI not yet available. | Backend Only |  (partial)
+Delete Process (Archive / Suspend Case) | Actions visible in detail view; confirmation modal; status transitions (Archive/Suspend); always allowed; updateDate recorded; navigation to list. | Only backend implemented: status transitions, update logging, validation rules. No UI buttons yet. | Backend Only |  (partial)
 
 
 ## Sprint Retrospective
