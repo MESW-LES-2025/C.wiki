@@ -228,6 +228,10 @@ The Lawyer Management Module is now operational and ready for extension in upcom
 
 At the end of the sprint, the group faced a GitHub Actions minute quota issue, resolved by the decision to make the repository public to ensure the continuity of continuous integration and continuous deployment (CI/CD).
 
+[Suggested mockup (Figma)](https://drive.google.com/file/d/1Sh0sOJKwPUW64zh8ennRV5HcyLE0cES6/view?usp=sharing)
+
+[Brainstorming and navigation flows](https://miro.com/app/board/uXjVJtpQvKA=/)
+
 
 ### Planned vs Developed comparison with Project Board (Kanban) screenshots
 
@@ -271,7 +275,7 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 
 **Puzzles**
 * Workload balance
-* Blurred role boundaries, with member continuously frequently working outside their core area (e.g.,frontend focusedd members ending up doing backend tasks, unit tests and other things)
+* Blurred role boundaries, with member continuously frequently working outside their core area (e.g.,frontend focused members ending up doing backend tasks, unit tests and other things)
 * Documentation of changes, actions taken, decisions, code structure, etc...
 * Assign tasks that another person is working on
 * Don't use the correct labels
