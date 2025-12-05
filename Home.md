@@ -12,6 +12,14 @@ In order to login you can use these credentials to have access to an admin accou
  - email: professor@gmail.com
  - password: password
 
+A client account:
+ - email: professorCliente@gmail.com
+ - password: password
+
+A lawyer account:
+ - email: professorAdvogado@gmail.com
+ - password: password
+
 ---
 
 ## Overview
