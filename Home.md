@@ -372,6 +372,6 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 * Do not follow the DB Model
 * Ignore the SQL script sent to create DB objects
 * Poor communication blocked some tasks
-* Cancellation and subsequent delay of the trip compromised the execution of the previously scheduled activities
+* The cancellation and subsequent delay of the inbound trip of one of the team members compromised the execution of the previously scheduled activities
 * Unproductive discussions
 
