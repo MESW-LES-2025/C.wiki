@@ -331,8 +331,8 @@ Feature | Planned (Function) | Achieved (Buttons & Behavior) | Status | Checked
 List Processes | Filterable/searchable list (Process Nº, Title, Client, Lawyer, Status); sorting; navigation to details. | Fully implemented: pagination, search, filtering, sorting and action button for details. | Completed | ok
 View Process Details | Full read-only information, with lifecycle history and responsible lawyer. | Implemented with full dataset display + actions based on user role. | Completed | ok
 Create Process | Unique Process Number validation; mandatory fields; status initialization; link back to list. | Implemented fully with UI + backend validations + return navigation. | Completed | ok
-Update Process | Editable with field pre-fill; lifecycle status transitions; validations; cancel confirmation. | Implemented fully with validation errors and lifecycle transitions. | Incomplete | ok
-Delete/Inactivate Process | Suspend/Archive via confirmation popup; always allowed; UI update after submission. | Fully implemented soft deletion model and changes reflected on list in real-time. | Incomplete | ok
+Update Process | Editable with field pre-fill; lifecycle status transitions; validations; cancel confirmation. | Implemented fully with validation errors and lifecycle transitions. | Incomplete | partial
+Delete/Inactivate Process | Suspend/Archive via confirmation popup; always allowed; UI update after submission. | Fully implemented soft deletion model and changes reflected on list in real-time. | Incomplete | partial
 Roles and permission control | Visibility rules and logical enforcement (Client vs Lawyer vs Admin). | Role-based display, backend restrictions, unauthorized calls blocked. | Completed | ok
 
 
