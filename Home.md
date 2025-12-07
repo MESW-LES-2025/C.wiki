@@ -290,3 +290,68 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 * Only one DB, and this leads to serious problems, as Production/Staging can and should not be affected by developments in local environment
 * Few time to planning session
 
+
+
+
+## Closing Iteration (Sprint 3) 
+### Sprint Review
+
+Presentation of the product increment with full implementation of Process Management features in the frontend and backend, including roles and permission structuring for Clients, Lawyers, and System Administrator users.
+
+
+#### Review Deliverables:
+* Demonstration of the developed functionalities: [Consilium Sprint 3 - Demo highlight video](https:)
+
+Feature | Description | Demo Highlights
+-- | -- | --
+List a Process (Frontend) | Paginated list with search (Process Title, Process Number), filters (Status, Responsible Lawyer) and sorting options, with link to view details. | Emphasis on Search + Filters: Demonstration of list update using free-text search and dropdown filters. Sorting applied to Process Number and Creation Date.
+Create a Process (Frontend) | Creation form with all mandatory attributes: Title, Process Number, Client, Responsible Lawyer, Lifecycle Status (default = Active). Validation for uniqueness of Process Number and mandatory inputs. | Emphasis on Validation Behavior: Validation error shown when Process Number is duplicated. Confirmation on Save and return to list after success.
+View Process Details (Frontend) | Read-only view displaying all business data fields, including Status, assigned Lawyer, Client, Description, and creation dates. Action buttons available. | Emphasis on Completeness: Demonstration of all fields read-only and contextual display of Status (Active / Archived / Suspended).
+Update Process (Frontend) | Editable form with changeable responsible lawyer, title, description and lifecycle status. Critical validations: block invalid relationships and require mandatory fields. | Emphasis on integrity: Fields pre-loaded, validation triggered on loss of mandatory data, lifecycle transitions (“Suspend” / “Archive”).
+Delete a Process (Frontend) | Inactivation of a process through Archive/Suspend actions. Confirmation modal always required, followed by change of status and redirection to list. | Emphasis on controlled deletion: Show append-record strategy (soft delete), confirm popup, and immediate visual update showing new status.
+Roles for each user (Client, Lawyer and System Administrator) | Role-based visibility rules implemented across the module. Example: Clients cannot update or delete processes; Lawyers only update processes assigned to them; Administrator sees all actions. | Emphasis on Access Control: Demonstration of dynamic button and navigation availability per logged-in role.
+
+
+--
+### Achieved results
+Sprint 3 delivered the completion of the Process Management module with a fully functional frontend integrated with existing backend logic. All operations involving creation, listing, updating, viewing, and deletion (soft) are available and compliant with validations implemented in earlier backend increments.
+
+Another highlight was the implementation of role-based access control, which structured the system into three categories: Client, Lawyer, and System Administrator. Rules were enforced visually in the frontend (button visibility, navigation access) and logically in the backend (validation and persistence restrictions).
+
+
+[Suggested mockup (Figma)](https:)
+
+[Brainstorming and navigation flows](https://)
+
+
+### Planned vs Developed comparison with Project Board (Kanban) screenshots
+
+[Project Board - Start of Sprint 3](https://drive.google.com/file/d/1__lmf_GNUoX7OgVNns7hmNUnYgh254Dw/view?usp=sharing)
+
+[Project Board - End of Sprint 2](https://drive.google.com/file/d/1jGWN8yyb7ruUMBiHUwdzHmbKgproY1fj/view?usp=sharing)
+
+
+Feature | Planned (Function) | Achieved (Buttons & Behavior) | Status | Checked
+-- | -- | -- | -- | --
+List Processes | Filterable/searchable list (Process Nº, Title, Client, Lawyer, Status); sorting; navigation to details. | Fully implemented: pagination, search, filtering, sorting and action button for details. | Completed | ok
+View Process Details | Full read-only information, with lifecycle history and responsible lawyer. | Implemented with full dataset display + actions based on user role. | Completed | ok
+Create Process | Unique Process Number validation; mandatory fields; status initialization; link back to list. | Implemented fully with UI + backend validations + return navigation. | Completed | ok
+Update Process | Editable with field pre-fill; lifecycle status transitions; validations; cancel confirmation. | Implemented fully with validation errors and lifecycle transitions. | Completed | ok
+Delete/Inactivate Process | Suspend/Archive via confirmation popup; always allowed; UI update after submission. | Fully implemented soft deletion model and changes reflected on list in real-time. | Completed | ok
+Roles and permission control | Visibility rules and logical enforcement (Client vs Lawyer vs Admin). | Role-based display, backend restrictions, unauthorized calls blocked. | Completed | ok
+
+
+
+## Sprint Retrospective
+This ceremony captures key learnings, improvement opportunities, and proposed actions to strengthen team alignment and ensure steady progress toward the project’s objectives.
+
+**Did well**
+* A
+
+**Do differently**
+* I
+
+**Puzzles**
+* 
+
+
