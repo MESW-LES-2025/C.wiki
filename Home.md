@@ -300,7 +300,7 @@ Presentation of the product increment with full implementation of Process Manage
 
 
 #### Review Deliverables:
-* Demonstration of the developed functionalities: [Consilium Sprint 3 - Demo highlight video](https:)
+* Demonstration of the developed functionalities: [Consilium Sprint 3 - Demo highlight video](https://drive.google.com/file/d/1XzmVVuxa7iEP8b1vtccw0AyaOTQuE6dA/view?usp=sharing)
 
 Feature | Description | Demo Highlights
 -- | -- | --
@@ -323,9 +323,7 @@ Another highlight was the implementation of role-based access control, which str
 
 ### Planned vs Developed comparison with Project Board (Kanban) screenshots
 
-[Project Board - Start of Sprint 3](https://drive.google.com/file/d/1__lmf_GNUoX7OgVNns7hmNUnYgh254Dw/view?usp=sharing)
-
-[Project Board - End of Sprint 3](https://drive.google.com/file/d/1jGWN8yyb7ruUMBiHUwdzHmbKgproY1fj/view?usp=sharing)
+[Project Board - End of Sprint 3](https://drive.google.com/file/d/1yR7VN0eLV45PYUzMIzrTtJxlUg_ZGzdH/view?usp=sharing)
 
 
 Feature | Planned (Function) | Achieved (Buttons & Behavior) | Status | Checked
@@ -333,8 +331,8 @@ Feature | Planned (Function) | Achieved (Buttons & Behavior) | Status | Checked
 List Processes | Filterable/searchable list (Process Nº, Title, Client, Lawyer, Status); sorting; navigation to details. | Fully implemented: pagination, search, filtering, sorting and action button for details. | Completed | ok
 View Process Details | Full read-only information, with lifecycle history and responsible lawyer. | Implemented with full dataset display + actions based on user role. | Completed | ok
 Create Process | Unique Process Number validation; mandatory fields; status initialization; link back to list. | Implemented fully with UI + backend validations + return navigation. | Completed | ok
-Update Process | Editable with field pre-fill; lifecycle status transitions; validations; cancel confirmation. | Implemented fully with validation errors and lifecycle transitions. | Completed | ok
-Delete/Inactivate Process | Suspend/Archive via confirmation popup; always allowed; UI update after submission. | Fully implemented soft deletion model and changes reflected on list in real-time. | Completed | ok
+Update Process | Editable with field pre-fill; lifecycle status transitions; validations; cancel confirmation. | Implemented fully with validation errors and lifecycle transitions. | Incomplete | ok
+Delete/Inactivate Process | Suspend/Archive via confirmation popup; always allowed; UI update after submission. | Fully implemented soft deletion model and changes reflected on list in real-time. | Incomplete | ok
 Roles and permission control | Visibility rules and logical enforcement (Client vs Lawyer vs Admin). | Role-based display, backend restrictions, unauthorized calls blocked. | Completed | ok
 
 
