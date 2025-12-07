@@ -312,23 +312,20 @@ Delete a Process (Frontend) | Inactivation of a process through Archive/Suspend 
 Roles for each user (Client, Lawyer and System Administrator) | Role-based visibility rules implemented across the module. Example: Clients cannot update or delete processes; Lawyers only update processes assigned to them; Administrator sees all actions. | Emphasis on Access Control: Demonstration of dynamic button and navigation availability per logged-in role.
 
 
---
 ### Achieved results
 Sprint 3 delivered the completion of the Process Management module with a fully functional frontend integrated with existing backend logic. All operations involving creation, listing, updating, viewing, and deletion (soft) are available and compliant with validations implemented in earlier backend increments.
 
 Another highlight was the implementation of role-based access control, which structured the system into three categories: Client, Lawyer, and System Administrator. Rules were enforced visually in the frontend (button visibility, navigation access) and logically in the backend (validation and persistence restrictions).
 
 
-[Suggested mockup (Figma)](https:)
-
-[Brainstorming and navigation flows](https://)
+[Suggested mockup (Figma)](https://drive.google.com/file/d/1Sh0sOJKwPUW64zh8ennRV5HcyLE0cES6/view?usp=sharing)
 
 
 ### Planned vs Developed comparison with Project Board (Kanban) screenshots
 
 [Project Board - Start of Sprint 3](https://drive.google.com/file/d/1__lmf_GNUoX7OgVNns7hmNUnYgh254Dw/view?usp=sharing)
 
-[Project Board - End of Sprint 2](https://drive.google.com/file/d/1jGWN8yyb7ruUMBiHUwdzHmbKgproY1fj/view?usp=sharing)
+[Project Board - End of Sprint 3](https://drive.google.com/file/d/1jGWN8yyb7ruUMBiHUwdzHmbKgproY1fj/view?usp=sharing)
 
 
 Feature | Planned (Function) | Achieved (Buttons & Behavior) | Status | Checked
@@ -346,12 +343,35 @@ Roles and permission control | Visibility rules and logical enforcement (Client 
 This ceremony captures key learnings, improvement opportunities, and proposed actions to strengthen team alignment and ensure steady progress toward the project’s objectives.
 
 **Did well**
-* A
+* Endpoint protection and route blocking was finally implemented, which is a crucial part of the project
+* Increase the engagement in the planning session
+* Improvement of the usage of the sprint planning
+* Usage of Milestones
+* A second db branch was created, resulting in a clear separation between production and development DBs
+* Tasks on Github board were better organised
+* More frequent time estimates 
+* Clearly distribution of the tasks
+        * Process feature is almost finished, only needs a few adjustments and fixes, which represents a major improvement in the MVP
+        * Tasks based on the group alignment and focused at tech debits
+
 
 **Do differently**
-* I
+* Improve communication related to critical actions and matters
+* Branch cleanup after closed PRs and merges
+* Doing "unnecessary things" while evaluation criteria is still not met
+* Reduce the asynchronous messages
+* Lack of unit tests (unit test task was not delivered), which resulted in a decrease in coverage
+* Less WhatsApp messages, more online meeting to get status, and define next steps
 
 **Puzzles**
-* 
-
+* Workload balance
+* Documentation of changes, actions taken, decisions, code structure, etc...
+* Critical changes made to Prod DB, instead of Dev DB (if needed, should be the opposite, as production is the final version delivered and presentable to final user)	
+* Still no audit logs
+* Lack of commitment and tenacity of some members
+* Do not follow the DB Model
+* Ignore the SQL script sent to create DB objects
+* Poor communication blocked some tasks
+* Cancellation and subsequent delay of the trip compromised the execution of the previously scheduled activities
+* Unproductive discussions
 
