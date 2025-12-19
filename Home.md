@@ -398,3 +398,62 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 * The cancellation and subsequent delay of the inbound trip of one of the team members compromised the execution of the previously scheduled activities
 * Unproductive discussions
 
+----------------------------
+
+
+## Closing Iteration (Sprint 4) 
+### Sprint Review
+
+Presentation of the product increment with full implementation of Process Management features in the frontend and backend, including roles and permission structuring for Clients, Lawyers, and System Administrator users.
+
+
+#### Review Deliverables:
+* Demonstration of the developed functionalities: [Consilium Sprint 4 - Demo highlight video](https://drive.google.com....)
+
+Feature | Description | Demo Highlights
+-- | -- | --
+List a Process (Frontend) | Paginated list with search (Process Title, Process Number), filters (Status, Responsible Lawyer) and sorting options, with link to view details. | Emphasis on Search + Filters: Demonstration of list update using free-text search and dropdown filters. Sorting applied to Process Number and Creation Date.
+
+
+### Achieved results
+Sprint 4 delivered the completion of the Process Management module with a fully functional frontend integrated with existing backend logic. 
+
+
+[Suggested mockup (Figma)](https://drive.google.com/file/d/1c-wM-SV7u9XEevAPCwQKs3T8yxiMzEfU/view?usp=sharing)
+
+
+### Planned vs Developed comparison with Project Board (Kanban) screenshots
+
+
+[Project Board - Start of Sprint 4.1](https://drive.google.com/file/d/1Pvn1SALa4VSMSj6VfXDhw8Kw9H6srwD0/view?usp=sharing)
+
+[Project Board - Start of Sprint 4.2](https://drive.google.com/file/d/1Pk6yHTZFm1vlW_UFnAP4Rus1YJdV5eh0/view?usp=sharing)
+
+
+Feature | Planned (Function) | Achieved (Buttons & Behavior) | Status | Checked
+-- | -- | -- | -- | --
+List Processes | Filterable/searchable list (Process Nº, Title, Client, Lawyer, Status); sorting; navigation to details. | Fully implemented: pagination, search, filtering, sorting and action button for details. | Completed | ok
+
+## Unit Tests 
+![Unit Test Report (Frontend) - Sprint 4](https://drive.google.com/file/d/1hxkQzaV49NIaWQE2WSguFS_kxkuDNfaj/view?usp=sharing)
+
+![Unit Test Report (Backend) - Sprint 4](https:)
+
+
+## Sprint Retrospective
+This ceremony captures key learnings, improvement opportunities, and proposed actions to strengthen team alignment and ensure steady progress toward the project’s objectives.
+
+**Did well**
+* 
+
+
+**Do differently**
+* 
+
+**Puzzles**
+* 
+
+
+
+
+
