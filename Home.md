@@ -67,7 +67,7 @@ The business goals are directed toward positioning the company as an innovative 
 * Initial definition of personas (Administrator, Lawyer, Client).
 
 ### Selected Tools and Technologies
-* Comparative study of tools that prioritize performance, scalability, and integration with modern AI components. Results follow:
+Comparative study of tools that prioritize performance, scalability, and integration with modern AI components. Results follow:
 
 Category | Tools / Technologies | Notes
 -- | -- | --
