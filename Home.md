@@ -217,13 +217,13 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 
 *User Stories in Sprint Backlog*
 
-ID | User Story | Estimation (Story Points) | Notes
--- | -- | -- | --
-US09 | List Lawyers | 5 | Paginated list, search, and filters (Active/Inactive)
-US10 | View Lawyer Details | 5 | Read-only detail page
-US08 | Create a Lawyer | 5 | Registration form with validation and default “Active” status
-US11 | Update a Lawyer | 5 | Update form with unique identifier validation
-US12 | Delete a Lawyer | 5 | Deletion with active-case verification
+ID | User Story | Notes
+-- | -- | -- 
+US09 | List Lawyers | Paginated list, search, and filters (Active/Inactive)
+US10 | View Lawyer Details | Read-only detail page
+US08 | Create a Lawyer | Registration form with validation and default “Active” status
+US11 | Update a Lawyer | Update form with unique identifier validation
+US12 | Delete a Lawyer | Deletion with active-case verification
 
 
 ### Planned Deliverables
@@ -331,14 +331,14 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 
 *User Stories in Sprint Backlog*
 
-ID | User Story | Estimation (Story Points) | Notes
--- | -- | -- | --
-US | List Processes | 5 | Paginated list with search, filters (Status, Client, Lawyer) and sorting
-US | View Process Details | 3 | Read-only detailed view with lifecycle and relationships
-US | Create a Process | 5 | Creation form with mandatory fields and unique Process Number validation
-US | Update a Process | 5 | Editable fields, lifecycle transitions (Suspend / Archive) and validations
-US | Delete / Inactivate a Process | 5 | Soft delete using Archive/Suspend with confirmation modal
-US | Manage Roles and Permissions | 5 | Role-based access control for Client, Lawyer and Admin users
+ID | User Story | Notes
+-- | -- | -- 
+US | List Processes | Paginated list with search, filters (Status, Client, Lawyer) and sorting
+US | View Process Details | Read-only detailed view with lifecycle and relationships
+US | Create a Process | Creation form with mandatory fields and unique Process Number validation
+US | Update a Process | Editable fields, lifecycle transitions (Suspend / Archive) and validations
+US | Delete / Inactivate a Process | Soft delete using Archive/Suspend with confirmation modal
+US | Manage Roles and Permissions | Role-based access control for Client, Lawyer and Admin users
 
 
 ##Planned Deliverables
@@ -447,15 +447,15 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 
 *User Stories in Sprint Backlog*
 
-ID | User Story | Estimation (Story Points) | Notes
--- | -- | -- | --
-US | Send a new message | 5 | Client/Lawyer message creation flow
-US | View all messages for a process | 5 | Message listing filtered by process
-US | View message details | 3 | Detailed read-only message view
-US | Reply to an existing message | 3 | Reply flow within message context
-US | Search messages by process number | 3 | Search and filtering capability
-US | Visualise unread indicator for messages | 2 | Visual unread status
-US | Reassign message to a different process / lawyer | 5 | Message reassignment logic
+ID | User Story | Notes
+-- | -- | -- 
+US | Send a new message | Client/Lawyer message creation flow
+US | View all messages for a process | Message listing filtered by process
+US | View message details | Detailed read-only message view
+US | Reply to an existing message | Reply flow within message context
+US | Search messages by process number | Search and filtering capability
+US | Visualise unread indicator for messages | Visual unread status
+US | Reassign message to a different process / lawyer | Message reassignment logic
 
 ### Planned Deliverables
 
