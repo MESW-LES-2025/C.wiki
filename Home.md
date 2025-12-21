@@ -478,7 +478,7 @@ At the end of this sprint, the team delivered a functional end-to-end messaging 
 
 
 ### Review Deliverables:
-* Demonstration of the developed functionalities: [Consilium Sprint 4 - Demo highlight video](https://drive.google.com/file/d/1me1Izs602lWQkNt80THiGnmyWottI_A-/view?usp=sharing)
+* Demonstration of the developed functionalities: [Consilium Sprint 4 - Demo highlight video](https://drive.google.com/file/d/1F-uuOIf0_lHldZglcjhbpdGr67lQ-llW/view?usp=sharing)
 
 
 Feature | Description | Demo Highlights
