@@ -78,8 +78,6 @@ Database & Storage | PostgreSQL 16<br/> Qdrant (for AI and vector embeddings) | 
 DevOps & Tools | Docker & Docker Compose<br/> Make<br/> Git | Continuous automation and versioning
 
 
-
-
 ### Key Definitions
 * US (User Stories), AC (Acceptance Criteria) – defined for the first screens.
 * DoR (Definition of Ready) – validated for both business and technical aspects.
@@ -165,7 +163,7 @@ Update Client | Editable pre-filled form with unique checks, status change (Acti
 Delete Client | Permanent deletion (GDPR compliant), only if no active cases, confirmation before deletion. | Fully functional delete logic with button: Delete Record; includes confirmation popup and backend validation. | Completed | ok
 
 
-## Sprint Retrospective
+### Sprint Retrospective
 This ceremony captures key learnings, improvement opportunities, and proposed actions to strengthen team alignment and ensure steady progress toward the project’s objectives.
 
 **Did Well**
@@ -203,7 +201,7 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 * Wait Back-end finishes (or be advanced) to start front-end;
 * Define main infrastructure subjects during the sprint;
 
-
+--------------------------------------
 ## Iteration 2 – Lawyer Management Module (Sprint 2)
 *Iteration Objectives*
 * Implement the Lawyer Management module.
@@ -234,7 +232,6 @@ Documentation  | Updated API docs and data models
 
 ## Closing Iteration (Sprint 2) 
 ### Sprint Review
-
 Presentation of the product increment with implemented lawyer management features and backend process preparation.
 
 
@@ -250,7 +247,6 @@ Update Lawyer | Editable pre-filled form with uniqueness validations, Status cha
 Delete a Lawyer | Inactivation (soft delete) via "Delete" button on the list/details, preceded by confirmation and critical validation for active cases. | Emphasis on Inactivation Validation: Demonstration of the "Delete" action (inactivation) on the Detail View, showing the confirmation modal.
 Create a Process | Record creation with all mandatory fields (Title, Process N°, Client, Responsible Lawyer, etc.), uniqueness validation of Process N°, and active lifecycle initialization. | Data Modeling Only (Backend): Testing submission, expecting validation that all Mandatory Attributes and that the Process Number is unique.
 Delete Process | Status change to 'Archived' or 'Suspended' (inactivation) via action buttons on the Detail View, with confirmation and no block due to case integrity. | Data Modeling Only (Backend): Demonstration of the "Archive Case" and "Suspend Case" buttons.
-
 
 
 ### Achieved results
@@ -431,14 +427,14 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 
 ----------------------------
 ## Iteration 4 – Communication & Secure Messaging Module (Sprint 4)
-*Iteration Objectives*
+**Iteration Objectives**
 * Implement the Communication and Secure Messaging module between Clients and Lawyers.
 * Integrate messaging features with the existing Process Management module.
 * Deliver end-to-end functionality covering frontend and backend layers.
 * Improve usability with unread indicators, search and message reassignment.
 
 
-## Sprint Planning
+### Sprint Planning
 *User Stories in Sprint Backlog*
 
 ID | User Story | Estimation (Story Points) | Notes
@@ -451,7 +447,7 @@ US | Search messages by process number | 3 | Search and filtering capability
 US | Visualise unread indicator for messages | 2 | Visual unread status
 US | Reassign message to a different process / lawyer | 5 | Message reassignment logic
 
-## Planned Deliverables
+### Planned Deliverables
 
 Deliverable | Description
 -- | --
@@ -470,7 +466,7 @@ The Sprint Review presents an overview of the product increment achieved during 
 
 At the end of this sprint, the team delivered a functional end-to-end messaging flow, allowing users to send, receive, read, reply to, search and reassign messages across different processes.
 
-#### Review Deliverables:
+### Review Deliverables:
 * Demonstration of the developed functionalities: [Consilium Sprint 4 - Demo highlight video](https://drive.google.com....)
 
 
@@ -515,13 +511,13 @@ Unread Indicator | Visual unread flag | Implemented | Completed | ok
 UI Improvements | Navigation & layout improvements | Implemented | Completed | ok
 
 
-## Unit Tests 
+### Unit Tests 
 ![Unit Test Report (Frontend) - Sprint 4](https://drive.google)
 
 ![Unit Test Report (Backend) - Sprint 4](https:)
 
 
-## Sprint Retrospective
+### Sprint Retrospective
 This ceremony captures key learnings, improvement opportunities, and proposed actions to strengthen team alignment and ensure steady progress toward the project’s objectives.
 
 **Did well**
