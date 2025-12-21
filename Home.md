@@ -404,15 +404,24 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 ## Closing Iteration (Sprint 4) 
 ### Sprint Review
 
-Presentation of the product increment with full implementation of Process Management features in the frontend and backend, including roles and permission structuring for Clients, Lawyers, and System Administrator users.
+The Sprint Review presents an overview of the product increment achieved during Sprint 04, focusing on the implementation of the Communication module, including secure messaging between clients and lawyers, covering both frontend and backend layers.
 
+At the end of this sprint, the team delivered a functional end-to-end messaging flow, allowing users to send, receive, read, reply to, search and reassign messages across different processes.
 
 #### Review Deliverables:
 * Demonstration of the developed functionalities: [Consilium Sprint 4 - Demo highlight video](https://drive.google.com....)
 
+
 Feature | Description | Demo Highlights
 -- | -- | --
-List a Process (Frontend) | Paginated list with search (Process Title, Process Number), filters (Status, Responsible Lawyer) and sorting options, with link to view details. | Emphasis on Search + Filters: Demonstration of list update using free-text search and dropdown filters. Sorting applied to Process Number and Creation Date.
+Secure Client–Lawyer Messaging | Secure message exchange between Client and Lawyer roles | Message creation, unread indicators, reply flow
+View Messages by Process | List all messages related to a legal process | Filtering by process, navigation to details
+Message Details | Detailed message view with metadata | Read/unread status, timestamps
+Reply to Message | Ability to reply to an existing message | Thread continuity
+Reassign Message | Reassign message to another lawyer | Backend update + UI feedback
+Search Messages | Search messages by process number | Instant filtering
+Unread Indicator | Visual indicator for unread messages | UX improvement
+Frontend Improvements | UI refinements (Home, Sidebar, Logout) | Navigation clarity
 
 
 ### Achieved results
@@ -424,18 +433,28 @@ Sprint 4 delivered the completion of the Process Management module with a fully 
 
 ### Planned vs Developed comparison with Project Board (Kanban) screenshots
 
-
 [Project Board - Start of Sprint 4.1](https://drive.google.com/file/d/1Pvn1SALa4VSMSj6VfXDhw8Kw9H6srwD0/view?usp=sharing)
 
 [Project Board - Start of Sprint 4.2](https://drive.google.com/file/d/1Pk6yHTZFm1vlW_UFnAP4Rus1YJdV5eh0/view?usp=sharing)
 
+[Project Board - End of Sprint 4.1](https://drive.google.com/file/d/1U-tisbQruEiQ7du-VyorfJ_lDUByJMzb/view?usp=sharing)
 
-Feature | Planned (Function) | Achieved (Buttons & Behavior) | Status | Checked
+[Project Board - End of Sprint 4.2](https://drive.google.com/file/d/1Fu4lLCzxUOYFcyZJwpwqf8UdrN79jRJ-/view?usp=sharing)
+
+Feature | Planned (Sprint Backlog) | Achieved (Implementation) | Status | Checked
 -- | -- | -- | -- | --
-List Processes | Filterable/searchable list (Process Nº, Title, Client, Lawyer, Status); sorting; navigation to details. | Fully implemented: pagination, search, filtering, sorting and action button for details. | Completed | ok
+Secure Messaging | Client ↔ Lawyer communication | Fully implemented frontend + backend | Completed | ok
+Send Message | Compose & send message | Implemented (Frontend + Backend) | Completed | ok
+View Messages | List messages by process | Implemented with pagination/search | Completed | ok
+Message Details | Detailed message view | Fully implemented | Completed | ok
+Reply to Message | Reply within conversation | Implemented | Completed | ok
+Reassign Message | Transfer message to another lawyer | Implemented backend logic | Completed | ok
+Unread Indicator | Visual unread flag | Implemented | Completed | ok
+UI Improvements | Navigation & layout improvements | Implemented | Completed | ok
+
 
 ## Unit Tests 
-![Unit Test Report (Frontend) - Sprint 4](https://drive.google.com/file/d/1hxkQzaV49NIaWQE2WSguFS_kxkuDNfaj/view?usp=sharing)
+![Unit Test Report (Frontend) - Sprint 4](https://drive.google)
 
 ![Unit Test Report (Backend) - Sprint 4](https:)
 
@@ -444,14 +463,24 @@ List Processes | Filterable/searchable list (Process Nº, Title, Client, Lawyer,
 This ceremony captures key learnings, improvement opportunities, and proposed actions to strengthen team alignment and ensure steady progress toward the project’s objectives.
 
 **Did well**
-* 
+* Messages and Processes features were implemented, which is a crucial part of the project
+* More frequent time estimates 
+* Clear distribution of the tasks
+* Test Coverage Improved
+* Small features and improvements were included in the website, resulting in a very important and significative UI/UX experience (ex: option to see when the message was read, download process documents, sidebar clean up)
+* Home Pages were created and fully implemented for each of the 3 existing profiles (Lawyer, Client and Admin)
 
 
 **Do differently**
-* 
+* Improve communication related to critical actions and matters
+* Branch cleanup after closed PRs and merges
+* Reduce the asynchronous messages
+
 
 **Puzzles**
-* 
+* Workload balance
+* Documentation of changes, actions taken, decisions, code structure, etc...
+* Some features/tasks are still not fully delivered (ex: frontend unit tests and audit logs)
 
 
 
