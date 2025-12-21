@@ -315,6 +315,37 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 * Only one DB, and this leads to serious problems, as Production/Staging can and should not be affected by developments in local environment
 * Few time to planning session
 
+----------------------
+## Iteration 3 – Process Management Module (Sprint 3)
+*Iteration Objectives*
+
+* Complete the Process Management module with full frontend and backend integration.
+* Implement all core CRUD operations for Processes with business validations.
+* Enforce role-based access control for Clients, Lawyers and System Administrator users.
+* Ensure consistency with the existing backend logic and database model.
+
+## Sprint Planning
+*User Stories in Sprint Backlog*
+
+ID | User Story | Estimation (Story Points) | Notes
+-- | -- | -- | --
+US | List Processes | 5 | Paginated list with search, filters (Status, Client, Lawyer) and sorting
+US | View Process Details | 3 | Read-only detailed view with lifecycle and relationships
+US | Create a Process | 5 | Creation form with mandatory fields and unique Process Number validation
+US | Update a Process | 5 | Editable fields, lifecycle transitions (Suspend / Archive) and validations
+US | Delete / Inactivate a Process | 5 | Soft delete using Archive/Suspend with confirmation modal
+US | Manage Roles and Permissions | 5 | Role-based access control for Client, Lawyer and Admin users
+
+##Planned Deliverables
+
+Deliverable | Description
+-- | --
+Process UI Screens | List, View Details, Create, Update and Inactivate Processes
+Backend API Integration | Process CRUD endpoints with validation and lifecycle rules
+Role-Based Access Control | UI visibility rules and backend permission enforcement
+Process Lifecycle Management | Active, Suspended and Archived states with transitions
+Testing | Functional and regression testing of Process flows
+Documentation | Updated API documentation and Process data model
 
 
 
