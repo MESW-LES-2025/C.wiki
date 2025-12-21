@@ -207,7 +207,7 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 ----------------------------------------------------------------------
 
 ## Iteration 2 – Lawyer Management Module (Sprint 2)
-*Iteration Objectives*
+### Iteration Objectives
 * Implement the Lawyer Management module.
 * Reuse and extend the architecture model applied in the Clients module.
 * Improve testing coverage and technical documentation.
@@ -318,7 +318,7 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 ----------------------------------------------------------------------
 
 ## Iteration 3 – Process Management Module (Sprint 3)
-*Iteration Objectives*
+### Iteration Objectives
 
 * Complete the Process Management module with full frontend and backend integration.
 * Implement all core CRUD operations for Processes with business validations.
@@ -433,7 +433,7 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 ----------------------------------------------------------------------
 
 ## Iteration 4 – Communication & Secure Messaging Module (Sprint 4)
-**Iteration Objectives**
+### Iteration Objectives
 * Implement the Communication and Secure Messaging module between Clients and Lawyers.
 * Integrate messaging features with the existing Process Management module.
 * Deliver end-to-end functionality covering frontend and backend layers.
