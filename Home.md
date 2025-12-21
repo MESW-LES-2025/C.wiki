@@ -20,7 +20,7 @@ A lawyer account:
  - email: professorAdvogado@gmail.com
  - password: password
 
----
+----------------------------------------------------------------------
 
 ## Overview
 
@@ -91,6 +91,7 @@ Early studies of layout and screen flow:
 
 *Prototypes available in the Figma repository* ([Figma](https://www.figma.com/design/ikYWLMQOzDMMxYz5rcpeKb/LES?node-id=0-1&p=f&m=draw))
 
+----------------------------------------------------------------------
 
 ## Iteration 1 – Client Management Module (Sprint 1)
 ### Iteration Objectives
@@ -131,6 +132,7 @@ Documentation  | Updated in Git repository
 ### Sprint Review
 
 Presentation of the product increment with implemented client management features.
+
 
 ### Review Deliverables:
 * Demonstration of the developed functionalities: [Consilium Sprint 1 - Demo highlight video](https://drive.google.com/file/d/1-yMR_ZgUDDKbukrZNAOal3PM9redWI5Q/view?usp=sharing)
@@ -201,7 +203,9 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 * Wait Back-end finishes (or be advanced) to start front-end;
 * Define main infrastructure subjects during the sprint;
 
---------------------------------------
+
+----------------------------------------------------------------------
+
 ## Iteration 2 – Lawyer Management Module (Sprint 2)
 *Iteration Objectives*
 * Implement the Lawyer Management module.
@@ -209,7 +213,7 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 * Improve testing coverage and technical documentation.
 
 
-## Sprint Planning
+### Sprint Planning
 *User Stories in Sprint Backlog*
 ID | User Story | Estimation (Story Points) | Notes
 -- | -- | -- | --
@@ -220,7 +224,7 @@ US11 | Update a Lawyer | 5 | Update form with unique identifier validation
 US12 | Delete a Lawyer | 5 | Deletion with active-case verification
 
 
-## Planned Deliverables
+### Planned Deliverables
 
 Deliverable | Description
 -- | --
@@ -235,7 +239,7 @@ Documentation  | Updated API docs and data models
 Presentation of the product increment with implemented lawyer management features and backend process preparation.
 
 
-#### Review Deliverables:
+### Review Deliverables:
 * Demonstration of the developed functionalities: [Consilium Sprint 2 - Demo highlight video](https://drive.google.com/file/d/1g_W1gCv1AQWYFB_66fVizOJMRojQhVVP/view)
 
 Feature | Description | Demo Highlights
@@ -279,7 +283,7 @@ Create Process | Full process creation flow with mandatory fields; uniqueness of
 Delete Process (Archive / Suspend Case) | Actions visible in detail view; confirmation modal; status transitions (Archive/Suspend); always allowed; updateDate recorded; navigation to list. | Only backend implemented: status transitions, update logging, validation rules. No UI buttons yet. | Backend Only |  (partial)
 
 
-## Sprint Retrospective
+### Sprint Retrospective
 This ceremony captures key learnings, improvement opportunities, and proposed actions to strengthen team alignment and ensure steady progress toward the project’s objectives.
 
 **Did well**
@@ -311,7 +315,8 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 * Only one DB, and this leads to serious problems, as Production/Staging can and should not be affected by developments in local environment
 * Few time to planning session
 
-----------------------
+----------------------------------------------------------------------
+
 ## Iteration 3 – Process Management Module (Sprint 3)
 *Iteration Objectives*
 
@@ -320,7 +325,7 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 * Enforce role-based access control for Clients, Lawyers and System Administrator users.
 * Ensure consistency with the existing backend logic and database model.
 
-## Sprint Planning
+### Sprint Planning
 *User Stories in Sprint Backlog*
 
 ID | User Story | Estimation (Story Points) | Notes
@@ -331,6 +336,7 @@ US | Create a Process | 5 | Creation form with mandatory fields and unique Proce
 US | Update a Process | 5 | Editable fields, lifecycle transitions (Suspend / Archive) and validations
 US | Delete / Inactivate a Process | 5 | Soft delete using Archive/Suspend with confirmation modal
 US | Manage Roles and Permissions | 5 | Role-based access control for Client, Lawyer and Admin users
+
 
 ##Planned Deliverables
 
@@ -344,14 +350,13 @@ Testing | Functional and regression testing of Process flows
 Documentation | Updated API documentation and Process data model
 
 
-
 ## Closing Iteration (Sprint 3) 
 ### Sprint Review
 
 Presentation of the product increment with full implementation of Process Management features in the frontend and backend, including roles and permission structuring for Clients, Lawyers, and System Administrator users.
 
 
-#### Review Deliverables:
+### Review Deliverables:
 * Demonstration of the developed functionalities: [Consilium Sprint 3 - Demo highlight video](https://drive.google.com/file/d/1XzmVVuxa7iEP8b1vtccw0AyaOTQuE6dA/view?usp=sharing)
 
 Feature | Description | Demo Highlights
@@ -388,8 +393,7 @@ Delete/Inactivate Process | Suspend/Archive via confirmation popup; always allow
 Roles and permission control | Visibility rules and logical enforcement (Client vs Lawyer vs Admin). | Role-based display, backend restrictions, unauthorized calls blocked. | Completed | ok
 
 
-
-## Sprint Retrospective
+### Sprint Retrospective
 This ceremony captures key learnings, improvement opportunities, and proposed actions to strengthen team alignment and ensure steady progress toward the project’s objectives.
 
 **Did well**
@@ -425,7 +429,9 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 * The cancellation and subsequent delay of the inbound trip of one of the team members compromised the execution of the previously scheduled activities
 * Unproductive discussions
 
-----------------------------
+
+----------------------------------------------------------------------
+
 ## Iteration 4 – Communication & Secure Messaging Module (Sprint 4)
 **Iteration Objectives**
 * Implement the Communication and Secure Messaging module between Clients and Lawyers.
