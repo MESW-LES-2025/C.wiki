@@ -399,6 +399,37 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 * Unproductive discussions
 
 ----------------------------
+## Iteration 4 – Communication & Secure Messaging Module (Sprint 4)
+*Iteration Objectives*
+* Implement the Communication and Secure Messaging module between Clients and Lawyers.
+* Integrate messaging features with the existing Process Management module.
+* Deliver end-to-end functionality covering frontend and backend layers.
+* Improve usability with unread indicators, search and message reassignment.
+
+
+## Sprint Planning
+*User Stories in Sprint Backlog*
+
+ID | User Story | Estimation (Story Points) | Notes
+-- | -- | -- | --
+US | Send a new message | 5 | Client/Lawyer message creation flow
+US | View all messages for a process | 5 | Message listing filtered by process
+US | View message details | 3 | Detailed read-only message view
+US | Reply to an existing message | 3 | Reply flow within message context
+US | Search messages by process number | 3 | Search and filtering capability
+US | Visualise unread indicator for messages | 2 | Visual unread status
+US | Reassign message to a different process / lawyer | 5 | Message reassignment logic
+
+## Planned Deliverables
+
+Deliverable | Description
+-- | --
+Messaging UI Screens | Send, list, view details, reply, unread indicator, search
+Backend API Integration | Message creation, listing, filtering, search and reassignment endpoints
+Process Integration | Messages linked and filtered by process
+Usability Improvements | Home page, sidebar and navigation refinements
+Testing | Regression and functional testing of messaging flows
+Documentation | Updated API endpoints and message data models
 
 
 ## Closing Iteration (Sprint 4) 
