@@ -214,7 +214,9 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 
 
 ### Sprint Planning
+
 *User Stories in Sprint Backlog*
+
 ID | User Story | Estimation (Story Points) | Notes
 -- | -- | -- | --
 US09 | List Lawyers | 5 | Paginated list, search, and filters (Active/Inactive)
@@ -326,6 +328,7 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 * Ensure consistency with the existing backend logic and database model.
 
 ### Sprint Planning
+
 *User Stories in Sprint Backlog*
 
 ID | User Story | Estimation (Story Points) | Notes
@@ -441,6 +444,7 @@ This ceremony captures key learnings, improvement opportunities, and proposed ac
 
 
 ### Sprint Planning
+
 *User Stories in Sprint Backlog*
 
 ID | User Story | Estimation (Story Points) | Notes
