@@ -425,8 +425,8 @@ Frontend Improvements | UI refinements (Home, Sidebar, Logout) | Navigation clar
 
 
 ### Achieved results
-Sprint 4 delivered the completion of the Process Management module with a fully functional frontend integrated with existing backend logic. 
-
+Sprint 04 delivered the main Communication and Secure Messaging features, with frontend and backend fully working together.
+During this sprint, Clients and Lawyers can send, view, reply to and manage messages, including unread indicators, search by process, and message reassignment, integrated with the existing process management logic.
 
 [Suggested mockup (Figma)](https://drive.google.com/file/d/1c-wM-SV7u9XEevAPCwQKs3T8yxiMzEfU/view?usp=sharing)
 
