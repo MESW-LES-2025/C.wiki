@@ -7,6 +7,13 @@
 - Letícia: 26 %
 - João: 26 %
 
+## José Costa
+- Anderson: 13 %
+- Gisele: 6 %
+- José: 27 %
+- Letícia: 27 %
+- João: 27 %
+
 
 # Consilium Wiki Home Page 
 
