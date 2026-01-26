@@ -1,3 +1,13 @@
+#Self and Peer Evaluation
+
+##João Martinho
+-Anderson: 15 %
+-Gisele: 7 %
+-José: 26 %
+-Letícia: 26 %
+-João: 26 %
+
+
 # Consilium Wiki Home Page 
 
 Welcome to the **Consilium** project documentation.  
