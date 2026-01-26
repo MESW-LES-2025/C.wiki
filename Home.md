@@ -1,6 +1,6 @@
-#Self and Peer Evaluation
+# Self and Peer Evaluation
 
-##João Martinho
+## João Martinho
 -Anderson: 15 %
 -Gisele: 7 %
 -José: 26 %
