@@ -1,5 +1,13 @@
 # Self and Peer Evaluation
 
+## Anderson Amorim
+- Anderson: 20 %
+- Gisele: 15 %
+- João: 25 %
+- José: 20 %
+- Letícia: 20 %
+
+
 ## João Martinho
 - Anderson: 15 %
 - Gisele: 7 %
