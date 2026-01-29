@@ -7,6 +7,12 @@
 - José: 20 %
 - Letícia: 20 %
 
+## Gisele 
+- Anderson: 22 %
+- Gisele: 18 %
+- João: 21 %
+- José: 19 %
+- Letícia: 20 %
 
 ## João Martinho
 - Anderson: 15 %
