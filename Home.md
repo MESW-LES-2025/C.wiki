@@ -28,6 +28,13 @@
 - Letícia: 27 %
 - João: 27 %
 
+## Letícia Coelho
+- Anderson: 14 %
+- Gisele: 8 %
+- José: 27 %
+- Letícia: 25 %
+- João: 26 %
+
 
 # Consilium Wiki Home Page 
 
